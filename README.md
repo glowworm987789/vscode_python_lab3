@@ -24,3 +24,4 @@ Hello, World!
 - `.gitignore` — исключения для временных файлов Python.
 - `.vscode/extensions.json` — рекомендация расширения Python для VS Code.
 - `GITHUB_SETUP.md` — инструкция по подключению к GitHub.
+Проверка синхронизации GitHub и Visual Studio Code.
